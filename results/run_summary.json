@@ -1,0 +1,43 @@
+{
+  "environment": "Google Colab",
+  "device": "cpu",
+  "encoder_precision": "float32",
+  "clips": 465,
+  "episodes": 4,
+  "human_genres": {
+    "politics": 465
+  },
+  "encoders": {
+    "xlmr/corrected": 768,
+    "minilm/corrected": 384
+  },
+  "seeds": [
+    17,
+    41,
+    73
+  ],
+  "agreement": {
+    "paired": 463,
+    "shared": 379,
+    "union_match": 0.67170626349892,
+    "union_kappa": 0.1838855194647061,
+    "shared_match": 0.820580474934037,
+    "shared_kappa": 0.32939554005880656
+  },
+  "app": {
+    "encoder": "xlmr",
+    "method": "logreg",
+    "training_targets": "Qwen",
+    "train_clips": 367,
+    "training_episodes": 3,
+    "outer_test_clips": 97,
+    "holdout": {
+      "macro_f1": 0.08167141500474834,
+      "uar": 0.16216216216216217,
+      "support": 97,
+      "scored_classes": 9
+    },
+    "cpu_seconds_cold": 37.120149330000004,
+    "cpu_seconds_150_warm": 56.4436963359999
+  }
+}
